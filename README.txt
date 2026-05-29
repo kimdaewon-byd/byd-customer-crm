@@ -1,14 +1,16 @@
-BYD 고객 관리 CRM - GitHub Pages 업로드용
+BYD 고객 관리 CRM - Supabase 클라우드 DB 연동 버전
 
-업로드 방법:
-1. 이 ZIP 파일을 압축 해제합니다.
-2. GitHub에서 새 저장소를 만듭니다. 예: byd-customer-crm
-3. index.html 파일을 저장소에 업로드합니다.
-4. Settings > Pages > Deploy from a branch > main / root 로 설정합니다.
-5. 생성된 주소를 PC와 휴대폰에서 열어 사용합니다.
+업로드:
+1. GitHub 저장소 byd-customer-crm으로 이동
+2. Add file > Upload files
+3. 이 폴더의 index.html 업로드
+4. Commit changes
+5. 1~3분 후 기존 주소 뒤에 ?cloud1 을 붙여 확인
+
+확인 주소 예시:
+https://kimdaewon-byd.github.io/byd-customer-crm/?cloud1
 
 주의:
-- 고객 데이터는 GitHub 서버가 아니라 각 브라우저의 localStorage에 저장됩니다.
-- PC와 휴대폰 데이터는 자동 동기화되지 않습니다.
-- 다른 기기에서 사용하려면 '백업 저장' 후 다른 기기에서 '백업 불러오기'를 사용하세요.
-- 실제 고객 개인정보를 장기 관리하려면 로그인/서버DB/권한관리 버전으로 확장하는 것이 안전합니다.
+- Supabase 로그인 후 고객DB가 클라우드에 저장됩니다.
+- 같은 이메일 계정으로 로그인하면 PC와 휴대폰에서 같은 DB를 볼 수 있습니다.
+- 기존 localStorage 버전 데이터는 JSON 백업 후 이 앱의 기존 백업 가져오기로 옮길 수 있습니다.
